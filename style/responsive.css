@@ -1,0 +1,77 @@
+
+@media (min-width: 1400px) {
+    /* start main */
+    main .contentMain {
+        transform: translate(-50%, 50%);
+        width: 50%;
+    }
+
+    main .contentMain p.fs-xxl {
+        font-size: 20px;
+    }
+    main .contentMain h2 {
+        font-size: 30px;
+    }
+
+    main .contentMain p.fs-description-30 {
+        font-size: 20px;
+    }
+
+    main .contentMain button {
+        font-size: 15px;
+    }
+    /* end main */
+} 
+
+@media (min-width: 1200px) and (max-width: 1400px) {
+    /* start main */
+    main .contentMain {
+        transform: translate(-50%, 70%);
+        width: 50%;
+    }
+
+    main .contentMain p.fs-xxl {
+        font-size: 15px;
+    }
+    main .contentMain h2 {
+        font-size: 25px;
+    }
+
+    main .contentMain p.fs-description-30 {
+        font-size: 10px
+    }
+
+    main .contentMain button {
+        font-size: 10px;
+    }
+    /* end main */
+} 
+
+
+@media (min-width: 993px) {
+    /* start nav */
+    nav i.fa-bars {
+        display: none;
+    }
+    /* End nav */
+}
+
+@media (max-width:993px) {
+    nav .Link_navbar,
+    nav .icon_navbar {
+        display: none;
+    }
+}
+
+@media (max-width : 992px) {
+    #withUs form .gridForm {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width:1200px) {
+    /* card Hover back index */
+    .cardProducts .productAll .productAllContainer .col .productCard .back .backIconContent {
+
+    }
+}

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <!-- Bootstrap File CSS -->
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <!-- BootStrap File JS -->
+    <script defer src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="node_modules/@fortawesome/fontawesome-free/css/all.min.css">
+    <!-- file swiper cdn -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="node_modules/swiper/swiper-bundle.min.css">
+    <!-- File Style All Page -->
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <!-- icon user -->
+    <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>account-alert-outline</title><path d="M20 12V7H22V13H20M20 17H22V15H20M10 13C12.67 13 18 14.34 18 17V20H2V17C2 14.34 7.33 13 10 13M10 4A4 4 0 0 1 14 8A4 4 0 0 1 10 12A4 4 0 0 1 6 8A4 4 0 0 1 10 4M10 14.9C7.03 14.9 3.9 16.36 3.9 17V18.1H16.1V17C16.1 16.36 12.97 14.9 10 14.9M10 5.9A2.1 2.1 0 0 0 7.9 8A2.1 2.1 0 0 0 10 10.1A2.1 2.1 0 0 0 12.1 8A2.1 2.1 0 0 0 10 5.9Z" /></svg> -->
+    
+    <!-- icon search -->
+    <!-- <i class="fa-solid fa-magnifying-glass"></i> -->
+    
+    <!-- icon heart -->
+    <!-- <i class="fa-regular fa-heart"></i> -->
+    
+    <!-- icon cart-minus -->
+    <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>cart-minus</title><path d="M16 6V4H8V6M7 18C5.9 18 5 18.9 5 20S5.9 22 7 22 9 21.1 9 20 8.1 18 7 18M17 18C15.9 18 15 18.9 15 20S15.9 22 17 22 19 21.1 19 20 18.1 18 17 18M7.2 14.8V14.7L8.1 13H15.5C16.2 13 16.9 12.6 17.2 12L21.1 5L19.4 4L15.5 11H8.5L4.3 2H1V4H3L6.6 11.6L5.2 14C5.1 14.3 5 14.6 5 15C5 16.1 5.9 17 7 17H19V15H7.4C7.3 15 7.2 14.9 7.2 14.8Z" /></svg> -->
+    
+    <!-- icon Shear -->
+    <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>share-variant</title><path d="M18,16.08C17.24,16.08 16.56,16.38 16.04,16.85L8.91,12.7C8.96,12.47 9,12.24 9,12C9,11.76 8.96,11.53 8.91,11.3L15.96,7.19C16.5,7.69 17.21,8 18,8A3,3 0 0,0 21,5A3,3 0 0,0 18,2A3,3 0 0,0 15,5C15,5.24 15.04,5.47 15.09,5.7L8.04,9.81C7.5,9.31 6.79,9 6,9A3,3 0 0,0 3,12A3,3 0 0,0 6,15C6.79,15 7.5,14.69 8.04,14.19L15.16,18.34C15.11,18.55 15.08,18.77 15.08,19C15.08,20.61 16.39,21.91 18,21.91C19.61,21.91 20.92,20.61 20.92,19A2.92,2.92 0 0,0 18,16.08Z" /></svg> -->
+    
+    <!-- icon Compare -->
+    <!-- <i class="fa-solid fa-arrow-right-arrow-left"></i> -->
+    
+    <!-- icon arrow-right -->
+    <!-- <i class="fa-solid fa-arrow-right"></i> -->
+    
+    <!-- icon chevron-right -->
+    <!-- <i class="fa-solid fa-chevron-right"></i> -->
+
+    <!-- icon location address -->
+    <!-- <i class="fa-classic fa-solid fa-location-dot"></i> -->
+
+    <!-- icon phone -->
+    <!-- <i class="fa-classic fa-solid fa-phone"></i> -->
+
+    <!-- icon clock -->
+    <!-- <i class="fa-classic fa-solid fa-clock"></i> -->
+
+    <!-- Start Nav -->
+    <nav class="p-2 position-fixed w-100 z-3">
+        <div class="container">
+            <div class="row">
+                <div class="logo_img col">
+                    <div class="imgLogo"><img src="img/nav/logo.png" alt="logo..."></div>
+                    <h1 class="fs-3 fw-bolder">Furniro</h1>
+                </div><!--logo_img-->
+                <div class="Link_navbar col align-self-center text-end">
+                    <div class="linksNav d-flex">
+                        <a href="#" class="ms-5">Home</a>
+                        <a href="shop.html" class="ms-5">Shop</a>
+                        <a href="#" class="ms-5">About</a>
+                        <a href="contant.html" class="ms-5">Contact</a>
+                    </div><!--linksNav-->
+                </div><!--Link_navbar-->
+                <div class="icon_navbar col align-self-center text-end">
+                    <div class="iconsNav">
+                        <svg class="ms-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>account-alert-outline</title><path d="M20 12V7H22V13H20M20 17H22V15H20M10 13C12.67 13 18 14.34 18 17V20H2V17C2 14.34 7.33 13 10 13M10 4A4 4 0 0 1 14 8A4 4 0 0 1 10 12A4 4 0 0 1 6 8A4 4 0 0 1 10 4M10 14.9C7.03 14.9 3.9 16.36 3.9 17V18.1H16.1V17C16.1 16.36 12.97 14.9 10 14.9M10 5.9A2.1 2.1 0 0 0 7.9 8A2.1 2.1 0 0 0 10 10.1A2.1 2.1 0 0 0 12.1 8A2.1 2.1 0 0 0 10 5.9Z" /></svg>
+                        <i class="ms-4 fa-solid fa-magnifying-glass"></i>
+                        <i class="ms-4 fa-regular fa-heart"></i>
+                        <svg class="ms-4" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>cart-minus</title><path d="M16 6V4H8V6M7 18C5.9 18 5 18.9 5 20S5.9 22 7 22 9 21.1 9 20 8.1 18 7 18M17 18C15.9 18 15 18.9 15 20S15.9 22 17 22 19 21.1 19 20 18.1 18 17 18M7.2 14.8V14.7L8.1 13H15.5C16.2 13 16.9 12.6 17.2 12L21.1 5L19.4 4L15.5 11H8.5L4.3 2H1V4H3L6.6 11.6L5.2 14C5.1 14.3 5 14.6 5 15C5 16.1 5.9 17 7 17H19V15H7.4C7.3 15 7.2 14.9 7.2 14.8Z" /></svg> 
+                    </div>
+                </div><!--icon_navbar-->
+                <i class="pe-lg-5 fs-5 fa-solid fa-bars align-content-center" ></i>
+                <i class="pe-lg-5 fs-5 fa-solid fa-xmark align-content-center d-none" id="barHid"></i>
+            </div>
+            <div class="containerLinksEventShow d-none">
+                <div class="linksNav d-flex">
+                    <a href="#" class="ms-5">Home</a>
+                    <a href="shop.html" class="ms-5">Shop</a>
+                    <a href="#" class="ms-5">About</a>
+                    <a href="contant.html" class="ms-5">Contact</a>
+                </div><!--linksNav-->
+
+                <div class="iconsNav">
+                    <svg class="ms-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>account-alert-outline</title><path d="M20 12V7H22V13H20M20 17H22V15H20M10 13C12.67 13 18 14.34 18 17V20H2V17C2 14.34 7.33 13 10 13M10 4A4 4 0 0 1 14 8A4 4 0 0 1 10 12A4 4 0 0 1 6 8A4 4 0 0 1 10 4M10 14.9C7.03 14.9 3.9 16.36 3.9 17V18.1H16.1V17C16.1 16.36 12.97 14.9 10 14.9M10 5.9A2.1 2.1 0 0 0 7.9 8A2.1 2.1 0 0 0 10 10.1A2.1 2.1 0 0 0 12.1 8A2.1 2.1 0 0 0 10 5.9Z" /></svg>
+                    <i class="ms-4 fa-solid fa-magnifying-glass"></i>
+                    <i class="ms-4 fa-regular fa-heart"></i>
+                    <svg class="ms-4" xmlns="http://www.w3.org/2000/svg" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" viewBox="0 0 24 24"><title>cart-minus</title><path d="M16 6V4H8V6M7 18C5.9 18 5 18.9 5 20S5.9 22 7 22 9 21.1 9 20 8.1 18 7 18M17 18C15.9 18 15 18.9 15 20S15.9 22 17 22 19 21.1 19 20 18.1 18 17 18M7.2 14.8V14.7L8.1 13H15.5C16.2 13 16.9 12.6 17.2 12L21.1 5L19.4 4L15.5 11H8.5L4.3 2H1V4H3L6.6 11.6L5.2 14C5.1 14.3 5 14.6 5 15C5 16.1 5.9 17 7 17H19V15H7.4C7.3 15 7.2 14.9 7.2 14.8Z" /></svg> 
+                </div><!--iconsNav-->
+            </div>
+        </div>
+    </nav>
+    <!-- end Nav -->
+
+    <!-- Start Main -->
+    <main id="mainHome">
+        <div class="container position-relative">
+            <div class="contentMain">
+                <p class="fs-xxl fw-bold">New Arrival</p>
+                <h2>Discover Our <br> new Collection</h2>
+                <p class="fs-description-30 mt-3 fw-semibold">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis.</p>
+                <button>BUY Now</button>
+            </div>
+        </div>
+    </main>
+    <!-- end Main -->
+
+    <!-- Start Browse The Range -->
+    <section class="container">
+        <div class="DivTitleSection mb-5">
+            <p class="title_Section">Browse The Range</p>
+            <p class="title_Section_Description">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+
+        <div class="cardsBrowse d-flex justify-content-around flex-wrap">
+            <div class="containerCardsBrowse">
+                <div class="imgCard w-100 overflow-hidden rounded-3"><img class="w-100" src="img/BrowseTheRoane/img1.png" alt="img..."></div>
+                <p class="mt-3 fw-bolder fs-4 text-center">Dining</p>
+            </div>
+            <div class="containerCardsBrowse">
+                <div class="imgCard overflow-hidden rounded-3"><img src="img/BrowseTheRoane/img2.png" alt="img..."></div>
+                <p class="mt-3 fw-bolder fs-4 text-center">Living</p>
+            </div>
+            <div class="containerCardsBrowse">
+                <div class="imgCard overflow-hidden rounded-3"><img src="img/BrowseTheRoane/img3.png" alt="img..."></div>
+                <p class="mt-3 fw-bolder fs-4 text-center">Bedroom</p>
+            </div>
+        </div>
+    </section>
+    <!-- end Browse The Range -->
+
+    <!-- Start card product  -->
+    <section class="cardProducts">
+        <div class="container">
+            <div class="DivTitleSection mb-5">
+                <p class="title_Section">Our Products</p>
+            </div>
+            <div class="productAll">
+                <div id="productAllContainer" class="rowGridCard gap-3">
+                    
+                </div>
+            </div>
+            <div class="text-center mt-4 mb-5">
+                <a href="shop.html"><button class="btn_Product">Show More</button></a>
+            </div>
+        </div>
+    </section>
+    <!-- End card product  -->
+
+    <!-- Start rooms code -->
+    <section id="room">
+        <div class="container">
+            <div class="row">
+                <div class="col-4">
+                    <div class="content_Swiper">
+                        <div class="contentSwiper">
+                            <h2>50+ Beautiful rooms inspiration</h2>
+                            <p>Our designer already made a lot of beautiful prototipe of rooms that inspire you</p>
+                            <button>Explore More</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-8">
+                    <!-- Swiper -->
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper d-flex gap-3">
+                            <div class="swiper-slide"><img src="img/swiper/1.png" alt="img.."></div>
+                            <div class="swiper-slide"><img src="img/swiper/2.png" alt="img.."></div>
+                            <div class="swiper-slide"><img src="img/swiper/1.png" alt="img.."></div>
+                            <div class="swiper-slide"><img src="img/swiper/2.png" alt="img.."></div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End rooms code -->
+
+    <section id="funiroFurniture">
+        <div class="DivTitleSection mb-5">
+            <p class="title_Section_Description">Share your setup with</p>
+        </div>
+        <div class="grid_funiroFurniture">
+            <!-- <img class="GridImg1" src="img/funiroFurniture/1.png" alt="img1">
+            <img class="GridImg2" src="img/funiroFurniture/2.png" alt="img2">
+            <img class="GridImg3" src="img/funiroFurniture/3.png" alt="img3">
+            <img class="GridImg4" src="img/funiroFurniture/4.png" alt="img4">
+            <img class="GridImg5" src="img/funiroFurniture/5.png" alt="img5">
+            <img class="GridImg6" src="img/funiroFurniture/6.png" alt="img6">
+            <img class="GridImg7" src="img/funiroFurniture/7.png" alt="img7">
+            <img class="GridImg8" src="img/funiroFurniture/8.png" alt="img8"> -->
+            <div class="DivTitleSection gridTitle"><p class="title_Section">#FuniroFurniture</p></div>
+            <div class="GridImg1"></div>
+            <div class="GridImg2"></div>
+            <div class="GridImg3"></div>
+            <div class="GridImg4"></div>
+            <div class="GridImg5"></div>
+            <div class="GridImg6"></div>
+            <div class="GridImg7"></div>
+            <div class="GridImg8"></div>
+            <div class="GridImg9"></div>
+        </div>
+    </section>
+
+    <!-- Start footer  -->
+    <footer>
+        <div class="container">
+            <div class="flexFooter d-flex justify-content-between">
+                <div class="d-flex flex-column">
+                    <p class="logoFooter">Funiro.</p>
+                    <p class="titleFooter">400 University Drive Suite 200 Coral<br>Gables,<br>FL 33134 USA</p>
+                </div>
+                <div class="d-flex flex-column">
+                    <p class="titleFooter">Links</p>
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="#">About</a>
+                    <a href="contant.html">Contact</a>
+                </div>
+                <div class="d-flex flex-column">
+                    <p class="titleFooter">Help</p>
+                    <a href="#">Payment Options</a>
+                    <a href="#">Returns</a>
+                    <a href="#">Privacy Policies</a>
+                </div>
+                <div class="">
+                    <p class="titleFooter">Newsletter</p>
+                    <div class="emailFooter">
+                        <input type="email" name="emailFooter" id="emailFooter" placeholder="Enter Your Email Address">
+                        <button>SUBSCRIBE</button>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="rightsFooter">
+                <p>2023 furino. All rights reverved</p>
+            </div>
+        </div>
+    </footer>
+    <!-- End footer -->
+
+
+
+    <!-- <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions">Enable both scrolling & backdrop</button> -->
+
+    <div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions" aria-labelledby="offcanvasWithBothOptionsLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasWithBothOptionsLabel">Backdrop with scrolling</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            
+        </div>
+    </div>
+    
+    
+    
+    
+    
+    
+
+    <!-- File script Event Index -->
+    <script src="script/Event.js"></script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="node_modules/swiper/swiper-bundle.min.js"></script>
+
+    <!-- File Script All Page -->
+    <script src="script/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+.SectionLineNav {
+    background-color: #F9F1E7;
+    padding: 20px 0;
+}
+
+section .lineHeightLine::after {
+    content: "";
+    border-right:2px solid rgb(0, 0, 0) ;
+}
+
+.SectionLineNav .navCardsShop {
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    height: 100%;
+}
+
+.SectionLineNav .leftNavShop .btn_StyleShop {
+    padding:5px 10px ;
+    background-color: var(--colorWhite);
+    color: rgb(221, 221, 221);
+}
+
+.cardProducts .productAll .rowGridCard .col {
+    background-color: var(--colorLightCard);
+}
+

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <!-- Bootstrap File CSS -->
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <!-- BootStrap File JS -->
+    <script defer src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="node_modules/@fortawesome/fontawesome-free/css/all.min.css">
+    <!-- File Style All Page -->
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <!-- Start Nav -->
+    <nav class="p-2 position-fixed w-100 z-3">
+        <div class="container">
+            <div class="row">
+                <div class="logo_img col">
+                    <div class="imgLogo"><img src="img/nav/logo.png" alt="logo..."></div>
+                    <h1 class="fs-3 fw-bolder">Furniro</h1>
+                </div><!--logo_img-->
+                <div class="Link_navbar col align-self-center text-end">
+                    <div class="linksNav d-flex">
+                        <a href="index.html" class="ms-5">Home</a>
+                        <a href="shop.html" class="ms-5">Shop</a>
+                        <a href="#" class="ms-5">About</a>
+                        <a href="#" class="ms-5">Contact</a>
+                    </div><!--linksNav-->
+                </div><!--Link_navbar-->
+                <div class="icon_navbar col align-self-center text-end">
+                    <div class="iconsNav">
+                        <svg class="ms-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>account-alert-outline</title><path d="M20 12V7H22V13H20M20 17H22V15H20M10 13C12.67 13 18 14.34 18 17V20H2V17C2 14.34 7.33 13 10 13M10 4A4 4 0 0 1 14 8A4 4 0 0 1 10 12A4 4 0 0 1 6 8A4 4 0 0 1 10 4M10 14.9C7.03 14.9 3.9 16.36 3.9 17V18.1H16.1V17C16.1 16.36 12.97 14.9 10 14.9M10 5.9A2.1 2.1 0 0 0 7.9 8A2.1 2.1 0 0 0 10 10.1A2.1 2.1 0 0 0 12.1 8A2.1 2.1 0 0 0 10 5.9Z" /></svg>
+                        <i class="ms-4 fa-solid fa-magnifying-glass"></i>
+                        <i class="ms-4 fa-regular fa-heart"></i>
+                        <svg class="ms-4" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>cart-minus</title><path d="M16 6V4H8V6M7 18C5.9 18 5 18.9 5 20S5.9 22 7 22 9 21.1 9 20 8.1 18 7 18M17 18C15.9 18 15 18.9 15 20S15.9 22 17 22 19 21.1 19 20 18.1 18 17 18M7.2 14.8V14.7L8.1 13H15.5C16.2 13 16.9 12.6 17.2 12L21.1 5L19.4 4L15.5 11H8.5L4.3 2H1V4H3L6.6 11.6L5.2 14C5.1 14.3 5 14.6 5 15C5 16.1 5.9 17 7 17H19V15H7.4C7.3 15 7.2 14.9 7.2 14.8Z" /></svg> 
+                    </div>
+                </div><!--icon_navbar-->
+                <i class="pe-lg-5 fs-5 fa-solid fa-bars align-content-center" ></i>
+                <i class="pe-lg-5 fs-5 fa-solid fa-xmark align-content-center d-none" id="barHid"></i>
+            </div>
+            <div class="containerLinksEventShow d-none">
+                <div class="linksNav d-flex">
+                    <a href="index.html" class="ms-5">Home</a>
+                    <a href="shop.html" class="ms-5">Shop</a>
+                    <a href="#" class="ms-5">About</a>
+                    <a href="#" class="ms-5">Contact</a>
+                </div><!--linksNav-->
+
+                <div class="iconsNav">
+                    <svg class="ms-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>account-alert-outline</title><path d="M20 12V7H22V13H20M20 17H22V15H20M10 13C12.67 13 18 14.34 18 17V20H2V17C2 14.34 7.33 13 10 13M10 4A4 4 0 0 1 14 8A4 4 0 0 1 10 12A4 4 0 0 1 6 8A4 4 0 0 1 10 4M10 14.9C7.03 14.9 3.9 16.36 3.9 17V18.1H16.1V17C16.1 16.36 12.97 14.9 10 14.9M10 5.9A2.1 2.1 0 0 0 7.9 8A2.1 2.1 0 0 0 10 10.1A2.1 2.1 0 0 0 12.1 8A2.1 2.1 0 0 0 10 5.9Z" /></svg>
+                    <i class="ms-4 fa-solid fa-magnifying-glass"></i>
+                    <i class="ms-4 fa-regular fa-heart"></i>
+                    <svg class="ms-4" xmlns="http://www.w3.org/2000/svg" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" viewBox="0 0 24 24"><title>cart-minus</title><path d="M16 6V4H8V6M7 18C5.9 18 5 18.9 5 20S5.9 22 7 22 9 21.1 9 20 8.1 18 7 18M17 18C15.9 18 15 18.9 15 20S15.9 22 17 22 19 21.1 19 20 18.1 18 17 18M7.2 14.8V14.7L8.1 13H15.5C16.2 13 16.9 12.6 17.2 12L21.1 5L19.4 4L15.5 11H8.5L4.3 2H1V4H3L6.6 11.6L5.2 14C5.1 14.3 5 14.6 5 15C5 16.1 5.9 17 7 17H19V15H7.4C7.3 15 7.2 14.9 7.2 14.8Z" /></svg> 
+                </div><!--iconsNav-->
+            </div>
+        </div>
+    </nav>
+    <!-- End Nav -->
+
+    <!-- Start main code -->
+    <main id="mainContact">
+        <div class="d-flex justify-content-center align-items-center w-100 h-100 flex-column">
+            <div class="mainLogo" style="margin-bottom: -20px;"><img src="img/nav/MeubelHouse_Logos.png" alt="img.."></div>
+            <h2>Contact</h2>
+            <div class="breadCramp">
+                <a href="index.html" class="activeBreadCramp">Home</a>
+                <a href="#">Contact</a>
+            </div><!--/.breadCramp-->
+        </div>
+    </main>
+    <!-- End main code -->
+
+    <!-- Start section withUs-->
+    <section id="withUs">
+        <div class="container">
+            <div class="titleContact">
+                <p class="titleFormContact">Get In Touch With Us</p>
+                <p class="descriptionContact">For More Information About Our Product & Services. Please Feel Free To Drop Us An Email. Our Staff Always Be There To Help You Out. Do Not Hesitate!</p>
+            </div>
+            <form action="">
+                <div class="gridForm d-flex align-content-center justify-content-center">
+                    <div class="row row-cols-6 flex-column w-100" style="padding: 0 0 0 180px;">
+                        <div class="col d-flex gap-4">
+                            <i class="mt-2 fa-classic fa-solid fa-location-dot"></i>
+                            <div class="decFormTitle">
+                                <h2>Address</h2>
+                                <p class="w-150">236 5th SE Avenue, New York NY10000, United States</p>
+                            </div>
+                        </div><!--col-->
+                        <div class="col d-flex gap-4">
+                            <i class="mt-2 fa-classic fa-solid fa-phone"></i>
+                            <div class="decFormTitle">
+                                <h2>Phone</h2>
+                                <p class="w-150">Mobile: +(84) 546-6789</p>
+                                <p class="w-150">Hotline: +(84) 546-6789</p>
+                            </div>
+                        </div><!--col-->
+                        <div class="col d-flex gap-4">
+                            <i class="mt-2 fa-classic fa-solid fa-clock"></i>
+                            <div class="decFormTitle">
+                                <h2>Working Time</h2>
+                                <p class="w-150">Monday-Friday: 9:00 - 22:00</p>
+                                <p class="w-150">Saturday-Sunday: 9:00 - 21:00</p>
+                            </div>
+                        </div><!--col-->
+                    </div><!--row-->
+                    <div class="row row-cols-6 flex-column w-100">
+                        <div class="nameForm">
+                            <label for="name">Your name</label>
+                            <input type="text" placeholder="Abc" id="name" name="name">
+                        </div><!--nameForm-->
+                        <div class="emailForm">
+                            <label for="email">Email address</label>
+                            <input type="email" placeholder="Abc@def.com" id="email" name="email">
+                        </div><!--emailForm-->
+                        <div class="subjectForm">
+                            <label for="subject">Subject</label>
+                            <input type="text" placeholder="This is an optional" id="subject" name="subject">
+                        </div><!--subjectForm-->
+                        <div class="messageForm">
+                            <label for="message">Message</label>
+                            <textarea name="message" id="message" placeholder="Hi! i’d like to ask about"></textarea>
+                        </div><!--messageForm-->
+                        <button class="">Submit</button>
+                    </div><!--row-->
+                </div>
+            </form>
+        </div>
+    </section>
+    <!-- End section withUs-->
+
+    <!-- Start section services -->
+    <section id="services">
+        <div class="container d-flex justify-content-between align-items-center flex-wrap h-100 ">
+            <div class="d-flex gap-2">
+                <div class="serviceImg"><img src="img/trophy.png" alt="img..."></div>
+                <div class="descriptionService">
+                    <h3>High Quality</h3>
+                    <p>crafted from top materials</p>
+                </div>
+            </div>
+            <div class="d-flex gap-2">
+                <div class="serviceImg"><img src="img/guarantee.png" alt="img..."></div>
+                <div class="descriptionService">
+                    <h3>Warranty Protection</h3>
+                    <p>Over 2 years</p>
+                </div>
+            </div>
+            <div class="d-flex gap-2">
+                <div class="serviceImg"><img src="img/shipping.png" alt="img..."></div>
+                <div class="descriptionService">
+                    <h3>Free Shipping</h3>
+                    <p>Order over 150 $</p>
+                </div>
+            </div>
+            <div class="d-flex gap-2">
+                <div class="serviceImg"><img src="img/customer-support.png" alt="img..."></div>
+                <div class="descriptionService">
+                    <h3>24 / 7 Support</h3>
+                    <p>Dedicated support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End section services-->
+
+    <!-- Start footer  -->
+    <footer>
+        <div class="container">
+            <div class="flexFooter d-flex justify-content-between">
+                <div class="d-flex flex-column">
+                    <p class="logoFooter">Funiro.</p>
+                    <p class="titleFooter">400 University Drive Suite 200 Coral<br>Gables,<br>FL 33134 USA</p>
+                </div>
+                <div class="d-flex flex-column">
+                    <p class="titleFooter">Links</p>
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="#">About</a>
+                    <a href="contant.html">Contact</a>
+                </div>
+                <div class="d-flex flex-column">
+                    <p class="titleFooter">Help</p>
+                    <a href="#">Payment Options</a>
+                    <a href="#">Returns</a>
+                    <a href="#">Privacy Policies</a>
+                </div>
+                <div class="">
+                    <p class="titleFooter">Newsletter</p>
+                    <div class="emailFooter">
+                        <input type="email" name="emailFooter" id="emailFooter" placeholder="Enter Your Email Address">
+                        <button>SUBSCRIBE</button>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="rightsFooter">
+                <p>2023 furino. All rights reverved</p>
+            </div>
+        </div>
+    </footer>
+    <!-- End footer -->
+
+
+
+
+    <!-- start offcanvas -->
+    <div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions" aria-labelledby="offcanvasWithBothOptionsLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasWithBothOptionsLabel">Backdrop with scrolling</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            
+        </div>
+    </div>
+    <!-- End offcanvas -->
+
+    <!-- File script Event Index -->
+    <script src="script/Event.js"></script>
+    <script src="script/script.js"></script>
+
+    <!-- File Script All Page -->
+    <script src="script/script_contact.js"></script>
+</body>
+</html>

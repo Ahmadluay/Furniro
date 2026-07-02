@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+    --colorWhite : #fff;
+    --colorBlack: #000;
+    --colorMainBOB : #FFF3E3;
+    --colorPrimary: #B88E2F;
+    --colorFontBlack: #333333;
+    --colorFontParagraphBlack: #666666;
+    --colorOpacityCard: #3A3A3A;
+    --colorAccentsRed: #E97171;
+    --colorAccentsGrean: #2EC1AC;
+    --colorProductParagraph :#898989;
+    --colorLightCard : #F4F5F7;
+    --colorService : #FAF3EA;
+    --colorTitleFooter :#9F9F9F;
+
+}
+
+a {
+    color: var(--colorWhite);
+    text-decoration: none;
+}
+
+.DivTitleSection {
+    width: 100%;
+    text-align: center;
+    margin: 40px auto 10px auto;
+}
+
+.title_Section {
+    font-weight: bold;
+    font-size: 30px;
+    margin-bottom: 0;
+}
+
+/* start breadCramp */
+.activeBreadCramp {
+    color:var(--color--black) !important ;
+}
+
+.breadCramp a {
+    color: var(--colorProductParagraph);
+}
+
+.breadCramp a:not(:last-of-type)::after {
+    content: ">";
+    margin: 0 10px;
+}
+
+.breadCramp a {
+    font-size: 1rem;
+    font-weight: bolder;
+}
+
+/* End breadCramp */

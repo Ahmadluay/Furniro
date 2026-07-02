@@ -1,0 +1,164 @@
+/* Start Contact main */
+#mainContact {
+    width: 100%;
+    height: 50vh;
+    background: url(../img/Frame.png) no-repeat ;
+    background-size: cover;
+}
+
+#mainContact h2 {
+    font-weight: 600;
+    font-size: 50px;
+}
+/* End Contact main */
+
+/* Start Contact withUs */
+#withUs .titleContact {
+    text-align: center;
+    width: 40%;
+    margin: auto;
+    margin-top: 80px;
+}
+
+#withUs .titleContact .titleFormContact {
+    font-weight: bolder;
+    font-size: 1.8em;
+}
+
+#withUs .titleContact .descriptionContact {
+    font-size: 1em;
+    color: gray;
+}
+
+.w-150 {
+    width: 200px;
+}
+
+#withUs .gridForm .decFormTitle {
+    line-height: 1;
+}
+
+#withUs form h2 {
+    font-size: 20px;
+}
+
+#withUs form {
+    width: 100%;
+    margin: 60px 0px 20px;
+    padding: 0 100px;
+}
+
+#withUs .nameForm,
+#withUs .emailForm,
+#withUs .subjectForm,
+#withUs .messageForm,
+#withUs .nameForm input,
+#withUs .emailForm input,
+#withUs .subjectForm input,
+#withUs .messageForm textarea,
+#withUs .nameForm label,
+#withUs .emailForm label,
+#withUs .subjectForm label,
+#withUs .messageForm label,
+#withUs button {
+    width: 100%;
+    display: block;
+    padding: 0;
+}
+
+#withUs .nameForm label,
+#withUs .emailForm label,
+#withUs .subjectForm label,
+#withUs .messageForm label {
+    margin-bottom: 10px;
+}
+
+#withUs .nameForm ,
+#withUs .emailForm ,
+#withUs .subjectForm, 
+#withUs .messageForm {
+    margin-bottom: 20px;
+}
+
+#withUs .nameForm input,
+#withUs .emailForm input,
+#withUs .subjectForm input, 
+#withUs .messageForm textarea {
+    padding: 10px 20px 10px;
+    border-radius: 10px;
+    border: 2px solid rgba(128, 128, 128, 0.447);
+}
+
+#withUs button {
+    display: inline-block;
+    width: fit-content;
+    border: 2px solid transparent;
+    background-color: var(--colorPrimary);
+    color: var(--colorWhite);
+    padding: 10px 80px;
+    border-radius: 10px;
+    margin-bottom:30px ;
+}
+
+#withUs button:hover {
+    color: var(--colorBlack);
+    background-color: transparent;
+    border: 2px solid var(--colorPrimary);
+}
+/* End Contact withUs */
+
+/* Start services */
+#services {
+    width: 100%;
+    height: 40vh;
+    background-color: var(--colorService);
+}
+/* Start services */
+
+/* Start footer */
+footer {
+    border-top: 2px solid rgba(128, 128, 128, 0.211);
+    margin-top: 30px;
+    padding-top: 50px;
+}
+
+footer .logoFooter {
+    font-size: 30px;
+    font-weight: 800;
+}
+
+footer .titleFooter {
+    color: var(--colorTitleFooter);
+}
+
+footer a {
+    color : var(--colorBlack);
+    line-height: 4;
+}
+
+footer a:hover {
+    color: var(--colorPrimary);
+}
+
+footer .emailFooter {
+    margin-top: 40px;
+}
+
+footer .emailFooter input {
+    border: 0;
+    border-bottom: 1px solid var(--colorBlack);
+}
+
+footer .emailFooter button {
+    border: 0;
+    border-bottom: 1px solid var(--colorBlack);
+    background-color: transparent;
+}
+
+footer .emailFooter button:hover {
+    background-color: var(--colorPrimary);
+    color: var(--colorWhite);
+}
+/* End footer */
+
+
